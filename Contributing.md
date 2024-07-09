@@ -1,4 +1,4 @@
-Setting up the Development Environment
+## Setting up the Development Environment
 
 * Make sure you are using the current version of Node.js (JScrewIt may or may not build well with older versions of Node.js)
 * Fork the repo on GitHub: https://github.com/fasttime/JScrewIt/fork.
