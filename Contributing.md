@@ -1,6 +1,6 @@
 ## Setting up the Development Environment
 
-* Make sure you are using the current version of Node.js (JScrewIt may or may not build well with older versions of Node.js)
+* Make sure you are using the current version of Node.js (JScrewIt may or may not build well with older versions of Node.js).
 * Fork the repo on GitHub: https://github.com/fasttime/JScrewIt/fork.
 * Clone your fork to your local machine: run `git clone https://github.com/${YOUR_GITHUB_USERNAME}/JScrewIt.git`.
 * In the local repo folder, run `npm run build` to install dependencies and build the project (this will take a few minutes).
