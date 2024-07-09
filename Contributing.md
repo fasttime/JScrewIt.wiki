@@ -9,6 +9,10 @@
 
 If the build starts to fail, it's possible that your local dependencies are out of date.
 
-* Delete your `node_modules` folder: `rm -rf node_modules`.
-* Delete `node_modules` folder in packages: `rm -rf packages/*/node_modules`.
+* Delete your `node_modules` folder:
+  * Bash: `rm -rf node_modules`
+  * PowerShell: `rm -Re -Fo node_modules`
+* Delete `node_modules` folder in packages:
+  * Bash: `rm -rf packages/*/node_modules`
+  * PowerShell: `rm -Re -Fo packages\*\node_modules`
 * Rerun `npm run build` and see if it works.
