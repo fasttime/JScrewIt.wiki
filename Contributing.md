@@ -13,3 +13,11 @@ If the build starts to fail, it's possible that your local dependencies are out 
   * Bash: `rm -rf node_modules packages/*/node_modules`
   * PowerShell: `rm -Re -Fo node_modules, packages\*\node_modules`
 * Rerun `npm run build` and see if it works.
+
+## Adding a feature
+
+### Define the feature
+
+### Specify feature compatibility
+
+### Add feature emulation logic
