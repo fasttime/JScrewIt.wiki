@@ -20,7 +20,7 @@ If the build starts to fail, it's possible that your local dependencies are out 
 
 Features are defined as key-value mappings in [src/lib/features.js](../blob/main/src/lib/features.js).
 At a minimum, an elementary feature definition should include a `description` and a `check` function.
-The full typing of a feature definition value can be seen in [packages/~feature-hub/src/feature.ts](../packages/~feature-hub/src/feature.ts) in the type `FeatureInfo`.
+The full typing of a feature definition value can be seen in [packages/~feature-hub/src/feature.ts](../blob/main/packages/~feature-hub/src/feature.ts) in the type `FeatureInfo`.
 
 ### Specify feature compatibility
 
