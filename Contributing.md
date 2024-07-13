@@ -64,3 +64,7 @@ This means that the engine feature `NODE_22` includes all elementary features av
 Some unit tests may require features that are not available in the current engine.
 Feature emulation helps to run those tests in all supported engines regardless of availability.
 Feature emulation logic is contained in file [helpers/feature-emulation.helpers.js](https://github.com/fasttime/JScrewIt/blob/main/test/helpers/feature-emulation.helpers.js).
+Each elementary feature has an associated 
+[This commit](../commit/c242acb4a0084bdbc0a93bff37af00d5782ae071) adds support for feature `ITERATOR_HELPER`.
+
+* Feature emulation 
