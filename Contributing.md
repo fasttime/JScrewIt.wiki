@@ -60,3 +60,7 @@ The first line now says _**Characteristic Feature**_.
 This means that the engine feature `NODE_22` includes all elementary features available in the current engine.
 
 ### Add feature emulation logic
+
+Some unit tests may require features that are not available in the current engine.
+Feature emulation helps to run those tests in all supported engines regardless of availability.
+Feature emulation logic is contained in file [helpers/feature-emulation.helpers.js](https://github.com/fasttime/JScrewIt/blob/main/test/helpers/feature-emulation.helpers.js).
